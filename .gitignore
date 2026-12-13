@@ -35,12 +35,14 @@
 *.i*86
 *.x86_64
 *.hex
+eyetoy-proto
 
 # Debug files
 *.dSYM/
 *.su
 *.idb
 *.pdb
+*.dwo
 
 # Kernel Module Compile Results
 *.mod*
@@ -51,5 +53,29 @@ Module.symvers
 Mkfile.old
 dkms.conf
 
+# clangd / Bear
+.clangd
+.zed
+compile_commands.json
+.cache/
+
+# Captured data (frames, videos, USB captures, logs)
+frames/
+*.jpg
+*.jpeg
+*.mjpeg
+*.mkv
+*.mp4
+*.pcap
+*.pcapng
+*.log
+
 # debug information files
 *.dwo
+
+# Editor backup and patch leftovers
+*~
+*.swp
+*.swo
+*.orig
+*.rej
